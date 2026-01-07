@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MyFlix</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #141414;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    .navbar {
+      background: black;
+      padding: 15px 25px;
+      font-size: 24px;
+      color: #e50914;
+      font-weight: bold;
+    }
+    .section {
+      padding: 20px;
+    }
+    .section h2 {
+      margin-bottom: 10px;
+    }
+    .row {
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+    }
+    .card {
+      min-width: 200px;
+      height: 120px;
+      background: #333;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 18px;
+    }
+    .card:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">MyFlix</div>
+
+  <div class="section">
+    <h2>My Videos</h2>
+    <div class="row">
+      <div class="card">Video 1</div>
+      <div class="card">Video 2</div>
+      <div class="card">Video 3</div>
+    </div>
+  </div>
+
+</body>
+</html>
